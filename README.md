@@ -2,11 +2,15 @@
 
 Bring back the classic game portal with a blue masthead, illustrated news cards and compact ranking tables.
 
-[Download Classic 5.1.0](https://github.com/zonely-gen-tr/Zonely-Theme-Classic/releases/download/v5.1.0/Zonely-Classic-5.1.0-4c82a937da467f2f.zip) · [Release notes](https://github.com/zonely-gen-tr/Zonely-Theme-Classic/releases/latest) · [Checksums](SHA256SUMS.txt)
+[Download Classic 5.1.1](https://github.com/zonely-gen-tr/Zonely-Theme-Classic/releases/download/v5.1.1/Zonely-Classic-5.1.1-75b742b184a6b479.zip) · [Release notes](https://github.com/zonely-gen-tr/Zonely-Theme-Classic/releases/latest) · [Checksums](SHA256SUMS.txt)
+
+## Theme preview
 
 | Light | Dark |
 | --- | --- |
-| ![Classic in light mode](preview/light.webp) | ![Classic in dark mode](preview/dark.webp) |
+| ![Classic in light mode](showcase/Classic-light.webp) | ![Classic in dark mode](showcase/Classic-dark.webp) |
+
+[Open the full light preview](showcase/Classic-light.webp) · [Open the full dark preview](showcase/Classic-dark.webp)
 
 ## Use Classic
 

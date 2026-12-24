@@ -1,7 +1,7 @@
 {
   "id": "Classic",
   "name": "Classic",
-  "version": "5.1.0",
+  "version": "5.1.1",
   "author": "Zonely",
   "description": "Bring back the classic game portal with a blue masthead, illustrated news cards and compact ranking tables.",
   "public": true,
@@ -16,8 +16,8 @@
   "storageMode": "standalone",
   "assetMode": "php-static",
   "interiorFramework": "bootstrap",
-  "previewLight": "/Files/Src/Views/Themes/Classic/Assets/img/preview-light.png",
-  "previewDark": "/Files/Src/Views/Themes/Classic/Assets/img/preview-dark.png",
+  "previewLight": "Assets/img/preview-light.png",
+  "previewDark": "Assets/img/preview-dark.png",
   "previewAccent": "#945526",
   "localizedDescriptions": {
     "cs_CZ": "Známý klasický vzhled.",
