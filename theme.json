@@ -1,0 +1,43 @@
+{
+  "id": "Classic",
+  "name": "Classic",
+  "version": "5.1.0",
+  "author": "Zonely",
+  "description": "Bring back the classic game portal with a blue masthead, illustrated news cards and compact ranking tables.",
+  "public": true,
+  "supports": {
+    "light": true,
+    "dark": true
+  },
+  "category": "digital",
+  "extends": "",
+  "base": false,
+  "role": "theme",
+  "storageMode": "standalone",
+  "assetMode": "php-static",
+  "interiorFramework": "bootstrap",
+  "previewLight": "/Files/Src/Views/Themes/Classic/Assets/img/preview-light.png",
+  "previewDark": "/Files/Src/Views/Themes/Classic/Assets/img/preview-dark.png",
+  "previewAccent": "#945526",
+  "localizedDescriptions": {
+    "cs_CZ": "Známý klasický vzhled.",
+    "de_DE": "Ein vertrauter, klassischer Look.",
+    "en_US": "Bring back the classic game portal with a blue masthead, illustrated news cards and compact ranking tables.",
+    "es_ES": "Un estilo clásico y familiar.",
+    "fr_FR": "Un style classique et familier.",
+    "hi_IN": "एक जाना-पहचाना क्लासिक रूप।",
+    "hu_HU": "Ismerős, klasszikus megjelenés.",
+    "it_IT": "Un look classico e familiare.",
+    "ja_JP": "親しみやすいクラシックなデザイン。",
+    "nb_NO": "Et kjent, klassisk uttrykk.",
+    "nl_NL": "Een vertrouwde, klassieke uitstraling.",
+    "pl_PL": "Znajomy, klasyczny wygląd.",
+    "pt_BR": "Um visual clássico e familiar.",
+    "ro_RO": "Un aspect clasic și familiar.",
+    "ru_RU": "Знакомый классический стиль.",
+    "sv_SE": "Ett välkänt, klassiskt uttryck.",
+    "tr_TR": "Tanıdık, klasik bir görünüm.",
+    "vi_VN": "Phong cách cổ điển, quen thuộc.",
+    "zh_CN": "熟悉的经典风格。"
+  }
+}
